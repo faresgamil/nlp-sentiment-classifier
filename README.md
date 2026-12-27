@@ -14,4 +14,6 @@ The report covers the team's sentence vectorisation approach, the feed-forward n
 - Marinos Ashraf Gaber
 - Mohamed Mustafa Mohamed
 
+Fares Gamil worked on this project as part of the team.
+
 The report is the source for this project; no code, results or numbers are reproduced here.
